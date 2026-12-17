@@ -6,8 +6,13 @@
 .no {
   background-color: yellow;
 }
-.yes .no {
+/* .yes .no {
+  font-size: 32px;
+  font-family: Helvetica, "Times New Roman", sans-serif;
+} 
+i should've place a ',' beetween .yes and .no */
+
+.yes, .no {
   font-size: 32px;
   font-family: Helvetica, "Times New Roman", sans-serif;
 }
-/* im should have place a , beetween .yes and .no */
